@@ -20,7 +20,7 @@ The Digispark uses the Arduino IDE 1.6.5+ (Arduino 1.6.5r2 - NOT 1.6.6 or 1.6.7 
 * Run the Arduino application.
 * In the Arduino application go to the “File” menu and select “Preferences”
 
-![image](https://user-images.githubusercontent.com/28723539/184520279-e931d332-ca1f-4d0f-8a42-38d707e43b5f.png)
+![image](https://digistump.com/wiki/_media/digispark/tutorials/preferences.gif)
 
 * **In the box labeled “Additional Boards Manager URLs” enter:**
 
